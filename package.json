@@ -1,0 +1,9 @@
+{
+  "name": "my-drive-upload-app",
+  "version": "1.0.0",
+  "main": "api/upload.js",
+  "dependencies": {
+    "googleapis": "^105.0.0",
+    "busboy": "^1.6.0"
+  }
+}
